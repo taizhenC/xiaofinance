@@ -205,8 +205,8 @@ next step.
 ### TR-01 · [Feature] · Compliance & disclaimer layer — **S**
 **What:** Persistent non-advice disclaimer (仅供参考，不构成投资建议 / informational
 only, not investment advice) on every analytical surface (cards, detail, scoreboard,
-future exports); first-run acknowledgment in the wizard; LICENSE file for our code (MIT
-recommended); explicit in-repo statement of the MediaCrawler boundary (fetched at setup
+future exports); first-run acknowledgment in the wizard; [LICENSE](../LICENSE) covering MITNC-1.0 and
+prior MIT grants; explicit in-repo statement of the MediaCrawler boundary (fetched at setup
 under its own non-commercial license, never redistributed; personal, low-volume use);
 data-age always visible (already largely true — keep it a rule).
 **Why:** A public finance-adjacent tool without disclaimers is negligent, and the

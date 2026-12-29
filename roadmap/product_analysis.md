@@ -52,8 +52,9 @@ repository (reviewed 2026-07-12 at commit `6285a85`).
   visualize — reliably enough for its own author to use daily.
 - **Stage 2 (this roadmap):** a **public local-first release** — installable by
   non-developers on Windows and macOS, resilient collection, a presentation layer that
-  matches the quality of the data pipeline. Free, open source; the crawler dependency
-  stays user-fetched to respect its non-commercial license.
+  matches the quality of the data pipeline. The source is available under the
+  [project license](../LICENSE). Users fetch the crawler separately under its own
+  non-commercial license.
 - **Stage 3 (exploratory, gated on Stage 2 traction):** depth and reach — longer
   history, a second platform behind the provider abstraction, richer creator/export
   workflows, and a go/no-go on a hosted read-only "community edition" (requires licensed
