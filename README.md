@@ -48,7 +48,7 @@ Architecture notes live in [roadmap/technical_architecture.md](roadmap/technical
 
 ## License, boundaries & disclaimer
 
-- **xiaofinance itself is MIT-licensed** (see [LICENSE](LICENSE)).
+- **[MITNC-1.0 (MIT + NO CLAUDE)](LICENSE)** covers Taizhen Cheung’s work and contributions expressly licensed under those terms. Earlier contributions from others remain under the MIT License. Prior MIT grants remain in effect.
 - **MediaCrawler is not part of this software.** `xiaofinance setup` fetches a pinned checkout onto *your* machine, where it runs under its own non-commercial/learning license. xiaofinance talks to it over its CLI only — it is never bundled, imported, or redistributed. Keep usage personal and volumes modest.
 - **信息汇总，不是投资建议。** Every analytical surface carries 仅供参考，不构成投资建议 and a visible data age. The hit-rate scoreboard describes *the crowd's* past leans — it is not a prediction.
 - Raw third-party content stays on your machine and is pruned after 7 days; nothing is redistributed.
